@@ -1,0 +1,37 @@
+{
+  "branch": "central",
+  "branches": {
+    "central": 17,
+    "hill": 18
+  },
+  "notice": {
+    "text": "Check printer",
+    "attachment": {
+      "name": "report.txt",
+      "content": "Sensor OK"
+    }
+  },
+  "senders": [
+    {
+      "id": "other",
+      "branches": [
+        "hill"
+      ],
+      "quota": 1
+    },
+    {
+      "id": "A",
+      "branches": [
+        "central"
+      ],
+      "quota": 0
+    },
+    {
+      "id": "B",
+      "branches": [
+        "central"
+      ],
+      "quota": 2
+    }
+  ]
+}

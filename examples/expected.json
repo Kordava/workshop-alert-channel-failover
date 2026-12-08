@@ -1,0 +1,23 @@
+{
+  "attempts": [
+    {
+      "sender": "A",
+      "status": "quota_exhausted"
+    },
+    {
+      "sender": "B",
+      "status": "sent"
+    }
+  ],
+  "deliveries": [
+    {
+      "sender": "B",
+      "topic": 17,
+      "text": "Check printer",
+      "attachment": {
+        "name": "report.txt",
+        "content": "Sensor OK"
+      }
+    }
+  ]
+}
